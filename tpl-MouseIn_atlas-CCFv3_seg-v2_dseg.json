@@ -1,0 +1,5 @@
+{
+  "brain_part": {
+    "Description": "The part of the brain the region belongs to, as the authors' table gives it, each with an initial capital (for example Cerebral cortex, Midbrain, Fiber tracts; the authors write fiber tracts and ventricular systems in lower case)."
+  }
+}

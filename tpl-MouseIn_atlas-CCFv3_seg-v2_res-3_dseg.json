@@ -1,0 +1,3 @@
+{
+  "Description": "The regions of the Allen Mouse Brain Common Coordinate Framework, version 3 (Wang et al., 2020), in this template, in the authors' second grouping: 87 labels, each with an abbreviation and a brain part in the table (desc-DChv2 in the authors' OSF project, added there on 2026-05-18; they do not say what DChv2 stands for). seg-v1 is their first grouping, with 71 labels. On the grid of the brain mask (res-3)."
+}

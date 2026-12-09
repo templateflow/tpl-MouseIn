@@ -1,0 +1,88 @@
+index	name	abbreviation	brain_part
+1	Prefrontal cortex	PFC	Cerebral cortex
+2	Motor cortex	M	Cerebral cortex
+3	Primary somatosensory cortex	S1	Cerebral cortex
+4	Secondary somatosensory cortex	S2	Cerebral cortex
+5	Insular cortex	Ins	Cerebral cortex
+6	Auditory cortex	Au	Cerebral cortex
+7	Visual cortex	V	Cerebral cortex
+8	Anterior cingulate cortex	ACC	Cerebral cortex
+9	Retrosplenial cortex	Rsp	Cerebral cortex
+10	Parietal association cortex	PtA	Cerebral cortex
+11	Temporal association cortex	TeA	Cerebral cortex
+12	Perirhinal cortex	PRh	Cerebral cortex
+13	Olfactory bulb	OB	Cerebral cortex
+14	Olfactory peduncle	OP	Cerebral cortex
+15	Piriform cortex	Pir	Cerebral cortex
+16	Amygdala	Amy	Cerebral cortex
+17	Dorsal cornu Ammonis	CAd	Cerebral cortex
+18	Ventral cornu Ammonis	CAv	Cerebral cortex
+19	Dorsal dentate gyrus	DGd	Cerebral cortex
+20	Ventral dentate gyrus	DGv	Cerebral cortex
+21	Entorhinal cortex	Ent	Cerebral cortex
+22	Subiculum	Sub	Cerebral cortex
+23	Claustrum-endopiriform formation	Cl-En	Cerebral cortex
+24	Caudoputamen	CPu	Cerebral nuclei
+25	Ventral striatum	VSt	Cerebral nuclei
+26	Septum	Sep	Cerebral nuclei
+27	Globus pallidus	GP	Cerebral nuclei
+28	Ventral pallidum	VP	Cerebral nuclei
+29	Bed nuclei	BN	Cerebral nuclei
+30	Ventral thalamus	VTh	Interbrain
+31	Geniculate nucleus	GN	Interbrain
+32	Lateral thalamus	LTh	Interbrain
+33	Anterior thalamus	ATh	Interbrain
+34	Medial thalamus	MTh	Interbrain
+35	Intralaminar thalamic nuclei	ITN	Interbrain
+36	Perithalamus	PTh	Interbrain
+37	Habenula	Hb	Interbrain
+38	Periventricular hypothalamus	PH	Interbrain
+39	Medial hypothalamus	MH	Interbrain
+40	Lateral hypothalamus	LH	Interbrain
+41	Superior colliculus	SC	Midbrain
+42	Inferior colliculus	IC	Midbrain
+43	Substantia nigra	SN	Midbrain
+44	Ventral tegmental area	VTA	Midbrain
+45	Reticular nucleus	Rt	Midbrain
+46	Periaqueductal gray	PAG	Midbrain
+47	Pretectal region	PT	Midbrain
+48	Cuneiform nucleus	CnF	Midbrain
+49	Red nucleus	Rd	Midbrain
+50	Pedunculotegmental nucleus	PTg	Midbrain
+51	Raphe nuclei	Ra	Hindbrain
+52	Pons, sensory related	P-sen	Hindbrain
+53	Pons, motor related	P-mot	Hindbrain
+54	Pons, behavioral state related	P-sat	Hindbrain
+55	Medulla, sensory related	MY-ses	Hindbrain
+56	Medulla, motor related	MY-mot	Hindbrain
+57	Cerebellar vermis	CbV	Cerebellum
+58	Cerebellar hemispheres	CbH	Cerebellum
+59	(Para)flocculus	(P)Fl	Cerebellum
+60	Cerebellar nuclei	CbN	Cerebellum
+61	olfactory nerve	In	Fiber tracts
+62	anterior commissure, olfactory limb	aco	Fiber tracts
+63	optic nerve	IIn	Fiber tracts
+64	oculomotor nerve	IIIn	Fiber tracts
+65	trigeminal nerve	Vn	Fiber tracts
+66	facial nerve	VIIn	Fiber tracts
+67	vestibulocochlear nerve	VIIIn	Fiber tracts
+68	medial lemniscus	ml	Fiber tracts
+69	arbor vitae	arb	Fiber tracts
+70	cerebellar peduncles	cbp	Fiber tracts
+71	corpus callosum	cc	Fiber tracts
+72	corticospinal tract	cst	Fiber tracts
+73	internal capsule	ic	Fiber tracts
+74	cerebral peduncle	cp	Fiber tracts
+75	thalamus related	lfbst	Fiber tracts
+76	extrapyramidal fiber systems	eps	Fiber tracts
+77	anterior commissure, posterior limb	acp	Fiber tracts
+78	cingulum	cg	Fiber tracts
+79	fornix system	fxs	Fiber tracts
+80	stria terminalis	st	Fiber tracts
+81	hypothalamus related	mfbshy	Fiber tracts
+82	epithalamus related	mfbse	Fiber tracts
+83	lateral ventricle	VL	Ventricular systems
+84	third ventricle	V3	Ventricular systems
+85	cerebral aqueduct	Aq	Ventricular systems
+86	fourth ventricle	V4	Ventricular systems
+87	choroid plexus	chpl	Ventricular systems
