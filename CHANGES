@@ -1,3 +1,18 @@
+2.0.0 2026-12-10
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 7 files renamed. .renames.tsv
+    lists the former names, which the TemplateFlow client serves, with a warning,
+    until its version 27.0.
+  - template_description.json: Authors as "Family I"; Curators as "Family I"; res
+    blocks follow the file names and the image headers; BIDSVersion 1.11.0,
+    TemplateFlowVersion 2.0.0.
+  - Licenses: License CC-BY-SA-4.0 (was 'CC-by-nc-sa-4.0 International'); LICENSE
+    starts with its SPDX-License-Identifier line, parts of its text updated.
+  - Atlases: tpl-MouseIn_atlases.tsv describes the atlases (each row generates its
+    atlas-<label>_description.json).
+  - New files: README.md, docs/atlases/CCFv3.md,
+    tpl-MouseIn_atlas-CCFv3_seg-v1_dseg.tsv,
+    tpl-MouseIn_atlas-CCFv3_seg-v1_res-1_dseg.json.
+
 ## Wed Dec  9 00:00:00 2026 - tissue maps and two new files from the authors' project; codes; storage
 The three tissue probability maps (res-1 desc-CSF, desc-GM and desc-WM probseg) are written again
 from the authors' files on OSF, https://osf.io/szyqe/ (uploaded 2021-11-10):

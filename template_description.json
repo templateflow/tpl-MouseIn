@@ -1,55 +1,72 @@
 {
   "Authors": [
-    "Kim, E",
-    "MacNicol, E",
-    "Cash, D"
+    "Kim E",
+    "MacNicol E",
+    "Cash D"
   ],
-  "BIDSVersion": "1.6.0",
+  "BIDSVersion": "1.11.0",
   "Curators": [
-    "MacNicol, E",
-    "Kim, E"
+    "MacNicol E",
+    "Kim E"
   ],
   "Identifier": "MouseIn",
-  "License": "CC-by-nc-sa-4.0 International",
+  "License": "CC-BY-SA-4.0",
   "Name": "In Vivo MP2RAGE Templates of the C57Bl6/J Mouse Brain",
   "ReferencesAndLinks": [
     "https://osf.io/szyqe/"
   ],
   "Species": "Mus musculus",
-  "TemplateFlowVersion": "1.0.0",
+  "TemplateFlowVersion": "2.0.0",
   "res": {
     "1": {
-      "origin": [
-        5.7,
-        7.9125,
-        -2.7125
-      ],
-      "shape": [
-        456,
-        528,
-        320
-      ],
       "zooms": [
-        0.025,
-        0.025,
-        0.025
-      ]
-    },
-    "2": {
-      "origin": [
-        8.61909,
-        8.23389,
-        -3.30921
+        0.15,
+        0.15,
+        0.15
       ],
       "shape": [
         108,
         108,
         64
       ],
+      "origin": [
+        -8.6191,
+        -8.2339,
+        -3.3092
+      ]
+    },
+    "2": {
+      "zooms": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "shape": [
+        456,
+        528,
+        320
+      ],
+      "origin": [
+        -5.7,
+        -7.9125,
+        -2.7125
+      ]
+    },
+    "3": {
       "zooms": [
         0.15,
         0.15,
         0.15
+      ],
+      "shape": [
+        108,
+        108,
+        64
+      ],
+      "origin": [
+        -8.6149,
+        -8.2339,
+        -3.3092
       ]
     }
   }
