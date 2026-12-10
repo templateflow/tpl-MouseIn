@@ -1,0 +1,8 @@
+old_path	new_path
+tpl-MouseIn_res-1_atlas-CCFv3_desc-DC_dseg.nii.gz	tpl-MouseIn_atlas-CCFv3_seg-v1_res-1_dseg.nii.gz
+tpl-MouseIn_res-1_desc-CSF_probseg.nii.gz	tpl-MouseIn_res-1_label-CSF_probseg.nii.gz
+tpl-MouseIn_res-1_desc-GM_probseg.nii.gz	tpl-MouseIn_res-1_label-GM_probseg.nii.gz
+tpl-MouseIn_res-1_desc-WM_probseg.nii.gz	tpl-MouseIn_res-1_label-WM_probseg.nii.gz
+tpl-MouseIn_res-1_desc-brain_mask.nii.gz	tpl-MouseIn_res-3_desc-brain_mask.nii.gz
+tpl-MouseIn_res-1_inv-1_MP2RAGE.nii.gz	tpl-MouseIn_inv-1_res-1_MP2RAGE.nii.gz
+tpl-MouseIn_res-1_inv-2_MP2RAGE.nii.gz	tpl-MouseIn_inv-2_res-1_MP2RAGE.nii.gz
